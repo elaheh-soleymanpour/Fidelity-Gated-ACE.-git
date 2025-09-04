@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+matplotlib
+yfinance
+torch
+tqdm
+joblib
+seaborn
+requests
+lxml
+pyarrow

@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data and output folders
+data/
+demonstration_output/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
