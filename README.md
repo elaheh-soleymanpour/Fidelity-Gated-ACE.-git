@@ -6,18 +6,7 @@ This script showcases the superiority of the proposed **Enhanced F-ACE** model o
 
 ## Sample Output
 
-After running the script, a quantitative comparison table will be printed to the console, and a plot like the one below will be generated and saved to the `demonstration_output/` folder.
-
-
-
-## Project Structure
-.
-├── README.md
-├── run_demonstration.py    # Main script to run the demo
-├── requirements.txt
-├── .gitignore
-└── face/
-└── (Core F-ACE modules)
+After running the script, a quantitative comparison table will be printed to the console, and a plot will be generated and saved to the `demonstration_output/` folder.
 
 
 ## Setup Instructions
